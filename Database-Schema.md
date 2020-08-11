@@ -25,3 +25,13 @@
 
 * index on `director_id, unique: true`
 * `director_id` references `video`
+
+### Genres
+| column_name  | Data_type  | Details  |  
+|---|---|---|
+| `id`  |  integer | not_null, primary_key |
+| `genre` |  string | not_null |
+| `video_id`  |  integer | not_null, indexed, foreign_key |
+
+* index on `video_id, unique: true`
+* `video_id` references `video`
