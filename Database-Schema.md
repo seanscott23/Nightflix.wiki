@@ -1,7 +1,27 @@
 ### Users
-| column_name  | Data_type  | Details  |   |   |
-|---|---|---|---|---|
-| `id`  |  integer | not_null, primary_key |   |   |
-| `username` |  string | not_null, indexed, unique  |   |   |
-| `password digest` |  string | not_null  |   |   |
-| `session_token` |  string | not_null,indexed  |   |   |
+| column_name  | Data_type  | Details  |  
+|---|---|---|
+| `id`  |  integer | not_null, primary_key |
+| `username` |  string | not_null, indexed, unique  |
+| `password_digest` |  string | not_null  |
+| `session_token` |  string | not_null,indexed, unique  |
+| `created_at` |  datetime | not_null  |
+| `updated_at` |  datetime | not_null  |
+
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
+
+### Videos
+| column_name  | Data_type  | Details  |  
+|---|---|---|
+| `id`  |  integer | not_null, primary_key |
+| `title` |  string | not_null |
+| `genre` |  string | not_null |
+| `director_id`  |  integer | not_null, indexed, foreign_key |
+| `description` |  string | not_null  |
+| `created_at` |  datetime | not_null  |
+| `updated_at` |  datetime | not_null  |
+
+* index on `director_id, unique: true`
+* `director_id` references `video`
