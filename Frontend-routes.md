@@ -1,28 +1,23 @@
 Our components are organized as follows:
 
 Root
-  App
-    NavBar
-    (main component goes here)
-    Footer
+  * App
+    * NavBar
+    * (main component goes here)
+    * Footer
 The following routes, defined in App, will render components between NavBar and Footer.
 
  /
    Splash
 /login
-  SessionForm
+  *loginForm
 /signup
-  SessionForm
-/feed
-  VideosIndex
-  VideosIndexItem
-/users/:userId
-  ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/mylist/new
-ChirpForm
-/User/:userId
-  VideosShow
-/mylist/:chirpId/edit
-ChirpForm
+  *SignupForm
+/browse
+   * home page under users profile and different sections like popular, action, comedy etc.
+/browse/mylist
+   * list of my liked videos
+/browse/genre
+   * videos that match that genre
+/search
+  *search page for videos
