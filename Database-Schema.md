@@ -1,4 +1,4 @@
-### Users
+### `users`
 | column_name  | Data_type  | Details  |  
 |---|---|---|
 | `id`  |  integer | not_null, primary_key |
@@ -12,7 +12,7 @@
 * index on `session_token, unique: true`
 
 
-### Videos
+### `videos`
 | column_name  | Data_type  | Details  |  
 |---|---|---|
 | `id`  |  integer | not_null, primary_key |
@@ -26,7 +26,7 @@
 * index on `director_id, unique: true`
 * `director_id` references `video`
 
-### Genres
+### `genres`
 | column_name  | Data_type  | Details  |  
 |---|---|---|
 | `id`  |  integer | not_null, primary_key |
