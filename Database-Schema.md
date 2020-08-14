@@ -11,7 +11,6 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-
 ### `videos`
 | column_name  | Data_type  | Details  |  
 |---|---|---|
@@ -35,3 +34,14 @@
 
 * index on `video_id, unique: true`
 * `video_id` references `video`
+
+### `userlikes`
+| column_name  | Data_type  | Details  |  
+|---|---|---|
+| `id`  |  integer | not_null, primary_key |
+| `video_id`  |  integer | not_null, indexed, foreign_key |
+| `user_id`  |  integer | not_null, indexed, foreign_key |
+
+*  index on `[:user_id, :video_id], unique: true`
+* `video_id` references `videos`
+* `user_id` references `users`
