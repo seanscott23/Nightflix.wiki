@@ -8,6 +8,6 @@
 * `GET /api/videos` - returns relevant videos (filtered by data/params)
 * `GET /api/videos/:id` - returns specified video
 * `GET /api/videos/genre` - returns specified genre of videos
-### `userslist`
+### `userslikes`
 * `POST /api/videos/:video_id/userslist` - like a video
 * `DELETE /api/videos/:video_id/userslist` - unlike a video
